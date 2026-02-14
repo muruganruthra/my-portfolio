@@ -1,0 +1,22 @@
+.spin {
+    animation: spin 1s ease-in-out; /* Spin for 1 second */
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+.text-large {
+    font-size: 1.5rem; /* Adjust this value as needed */
+}
+
+/* You can also use media queries to specify different sizes for different screen widths */
+@media (min-width: 1024px) { /* Example for larger screens */
+    .text-large {
+        font-size: 2rem; /* Larger text size for full web view */
+    }
+}

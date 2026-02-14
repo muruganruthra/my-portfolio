@@ -1,0 +1,72 @@
+.skills-slider-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.skill-box {
+    width: 300px; /* Set a fixed width */
+    height: 300px; /* Set a fixed height */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: white; /* Background color for skill boxes */
+    color: black;
+    border-radius: 10px;
+    margin: 0 10px; /* Add margin to the sides */
+    transition: transform 0.5s ease-in-out;
+    position: relative;
+}
+
+.blur-box {
+    filter: blur(5px); /* Apply blur effect to the boxes */
+}
+
+.focus-box {
+    filter: none; /* No blur effect for the focused box */
+}
+
+.floating {
+    animation: floating 3s infinite alternate; /* Add floating animation */
+}
+
+@keyframes floating {
+    0% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(-5px);
+    }
+}
+
+.arrow {
+    background: transparent; /* No background */
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    color: black; /* Set arrow color to black */
+    position: absolute; /* Position arrows absolutely */
+    z-index: 10; /* Make sure arrows are above everything */
+}
+
+.left-arrow {
+    left: 10px; /* Position left arrow */
+}
+
+.right-arrow {
+    right: 10px; /* Position right arrow */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .skill-box {
+        width: 250px; /* Smaller width for mobile */
+        height: 250px; /* Smaller height for mobile */
+    }
+
+    .arrow {
+        font-size: 1.5rem; /* Smaller arrows for mobile */
+    }
+}
